@@ -1,0 +1,20 @@
+{
+  "id": "weixin",
+  "name": "WeChat Channel (ilink)",
+  "version": "1.0.0",
+  "description": "WeChat channel plugin for FastClaw via ilink bot API. Bridges personal WeChat messages to FastClaw agents using long-poll.",
+  "type": "channel",
+  "command": "node plugin.mjs",
+  "capabilities": ["channel"],
+  "config": {
+    "baseUrl": {
+      "type": "string",
+      "description": "ilink API base URL",
+      "default": "https://ilinkai.weixin.qq.com"
+    },
+    "accountsDir": {
+      "type": "string",
+      "description": "Directory containing account JSON files (default: ~/.fastclaw/weixin/accounts/)"
+    }
+  }
+}

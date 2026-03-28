@@ -1,0 +1,23 @@
+{
+  "name": "fastclaw-plugin-weixin",
+  "version": "1.0.0",
+  "description": "WeChat channel plugin for FastClaw via ilink bot API",
+  "type": "module",
+  "main": "plugin.mjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/videGavin/fastclaw-plugin-weixin.git"
+  },
+  "keywords": [
+    "fastclaw",
+    "fastclaw-plugin",
+    "wechat",
+    "weixin",
+    "ilink",
+    "channel"
+  ]
+}
